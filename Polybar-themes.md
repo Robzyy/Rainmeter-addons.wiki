@@ -1,0 +1,9 @@
+# Polybar themes
+
+First things first, make sure you have [Polybar](https://github.com/khanhas/Polybar) installed.
+
+
+1. Find where your skins are installed. If you haven't changed where your Rainmeter skins are installed, most likely they live under `~\Documents\Rainmeter\Skins`. I will be referring to this path as `$SkinsPath` from now on.
+2. In the cloned repo, navigate to `Polybar\Themes`.
+3. Copy the theme folder to `$SkinsPath\Polybar\Themes`.
+4. Open the Polybar settings skin and choose the freshly installed theme. 
