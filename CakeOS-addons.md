@@ -10,6 +10,7 @@ Make sure you have the base skin installed.
 [MonitorString]
 InlineSetting =Face    | #Font2#
 InlineSetting2=Size    | (#S#*16)
-Antialias  =1```
+Antialias  =1
+```
 5. Open the Rainmeter manage window, and click `Refresh all`.
 6. Load the addon(s).
