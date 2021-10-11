@@ -7,7 +7,7 @@ Make sure you have the base skin installed.
 5. Open the Rainmeter manage window, and click `Refresh all`.
 6. Load the addon(s).
 
-# System Monitor
+## System Monitor
 1. Append this code to your `$SkinsPath\CakeOS\@Resources\Styles.inc`:
 ```ini
 ; ----------------------------------------- System Monitor
